@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#162d34" />
+    <title>期末研习室 · 开源示例</title>
+    <link rel="icon" href="mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">跳到正文</a>
+    <header>
+      <div class="mast wrap">
+        <a class="brand" href="#home"
+          ><img src="mark.svg" alt="" width="36" height="36" /><span
+            >期末研习室</span
+          ></a
+        >
+        <nav aria-label="主导航">
+          <a data-tab="home" href="#home">总览</a
+          ><a data-tab="courses" href="#courses">课程册</a
+          ><a data-tab="sources" href="#sources">考情与资料</a
+          ><a data-tab="review" href="#review">错题本</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1"></main>
+    <div class="wrap end">
+      <span>开源演示 · 课程、课表与日程均为示例</span
+      ><a href="#home">回到总览</a>
+    </div>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <noscript>请启用 JavaScript 查看课程和练习。</noscript>
+    <script src="timetable.js"></script>
+    <script src="science.js"></script>
+    <script src="humanities.js"></script>
+    <script src="school.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
